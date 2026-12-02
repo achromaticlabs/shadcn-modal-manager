@@ -7,7 +7,8 @@ export default defineConfig({
 	splitting: false,
 	sourcemap: true,
 	clean: true,
-	treeshake: true,
+	// Keep the client directive; esbuild already tree-shakes the bundled entry.
+	treeshake: false,
 	minify: false,
 	external: ["react", "react-dom"],
 	banner: {

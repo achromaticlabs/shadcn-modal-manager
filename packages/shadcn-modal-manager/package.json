@@ -1,6 +1,6 @@
 {
 	"name": "shadcn-modal-manager",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Lightweight React modal manager with promise-based API. Supports Shadcn UI, Radix UI and Base UI.",
 	"license": "MIT",
 	"type": "module",
@@ -22,14 +22,15 @@
 	"files": [
 		"dist",
 		"src",
+		"CHANGELOG.md",
 		"README.md"
 	],
 	"scripts": {
 		"build": "tsup",
 		"dev": "tsup --watch",
 		"typecheck": "tsc --noEmit",
-		"lint": "ultracite check",
-		"lint:fix": "ultracite fix",
+		"lint": "ultracite check src tests tsup.config.ts vitest.config.ts package.json biome.json",
+		"lint:fix": "ultracite fix src tests tsup.config.ts vitest.config.ts package.json biome.json",
 		"test": "vitest run",
 		"prepublishOnly": "npm run build"
 	},
